@@ -1,3 +1,5 @@
+
+
 # ngx-confetti-explosion
 
 Let's celebrate with confetti! ngx-confetti-explosion is an Angular package that lets you create an amazing confetti explosion on your web page.
@@ -42,7 +44,7 @@ Customizing behavior with options:
 | particleSize        | Size of the confetti particles in pixels.                                                      | number                 | 12                        | `<ngx-confetti-explosion [particleSize]="20"></ngx-confetti-explosion>`      |
 | duration            | Duration of the confetti animation in milliseconds.                                           | number                 | 3500                      | `<ngx-confetti-explosion [duration]="5000"></ngx-confetti-explosion>`        |
 | colors              | Colors to use for the confetti particles. Provide an array of strings representing colors.   | string[]               | `['#FFC700', '#FF0000', '#2E3191', '#41BBC7']` | `<ngx-confetti-explosion [colors]="['var(--yellow)', 'var(--red)', '#2E3191', '#41BBC7']"></ngx-confetti-explosion>`       |
-| particlesShape      | Shape of particles to use. Can be `'mix'`, `'circles'`, or `'rectangles'`.                    | `'mix' | 'circles' | 'rectangles'` | 'mix'                     | `<ngx-confetti-explosion [particlesShape]="'circles'"></ngx-confetti-explosion>` |
+| particleShape       | Shape of particles to use. Can be `'mix'`, `'circles'`, or `'rectangles'`.                    | `'mix' | 'circles' | 'rectangles'` | 'mix'                     | `<ngx-confetti-explosion [particleShape]="'circles'"></ngx-confetti-explosion>` |
 | force               | Force of the confetti particles. Should be a value between 0 and 1.                            | number                 | 0.5                       | `<ngx-confetti-explosion [force]="0.3"></ngx-confetti-explosion>`            |
 | stageHeight         | Height of the confetti animation stage in pixels. Confetti will only fall within this height.  | number                 | 800                       | `<ngx-confetti-explosion [stageHeight]="500"></ngx-confetti-explosion>`      |
 | stageWidth          | Width of the confetti animation stage in pixels. Confetti will only fall within this width.    | number                 | 1600                      | `<ngx-confetti-explosion [stageWidth]="500"></ngx-confetti-explosion>`       |
